@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Volleyball Scratch Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap (for layout only, not theme page) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Your main site styles (optional but fine for consistency) -->
+    <link href="css/styles.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color: white;
+        }
+
+        .section-box {
+            background: rgba(255,255,255,0.08);
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 12px;
+        }
+
+        h1, h2, h3 {
+            font-weight: 700;
+        }
+
+        a {
+            color: #00d4ff;
+        }
+
+        .anchor-link {
+            margin-top: 40px;
+        }
+
+        iframe {
+            border-radius: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container py-5">
+
+    <!-- Title -->
+    <div class="section-box text-center">
+        <h1 id="top">Volleyball Passion Page</h1>
+        <p>My favorite sport: skill, teamwork, and competition</p>
+    </div>
+
+    <!-- Ordered + Unordered List (REQUIRED) -->
+    <div class="section-box">
+        <h2>Why I Love Volleyball</h2>
+
+        <ol>
+            <li>Skills
+                <ul>
+                    <li>Serving</li>
+                    <li>Passing</li>
+                    <li>Hitting</li>
+                </ul>
+            </li>
+
+            <li>Teamwork
+                <ul>
+                    <li>Communication</li>
+                    <li>Rotation strategy</li>
+                </ul>
+            </li>
+
+            <li>Competition</li>
+        </ol>
+    </div>
+
+    <!-- Image (NOT bootstrap theme image) -->
+    <div class="section-box text-center">
+        <h2>Volleyball in Action</h2>
+        <img src="https://images.unsplash.com/photo-1592656094267-764a45160876"
+             class="img-fluid rounded"
+             alt="Volleyball game">
+    </div>
+
+    <!-- YouTube Embed (REQUIRED) -->
+    <div class="section-box text-center">
+        <h2>Watch Volleyball Highlights</h2>
+
+        <iframe width="100%" height="400"
+            src="https://www.youtube.com/embed/2n8yF1qzYfQ"
+            title="Volleyball Video"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- Tableau Embed (REQUIRED) -->
+    <div class="section-box text-center">
+        <h2>Volleyball Analytics</h2>
+
+        <iframe src="https://public.tableau.com/views/RegionalSampleWorkbook/Storms"
+                width="100%" height="500"></iframe>
+    </div>
+
+    <!-- Div block 1 -->
+    <div class="section-box">
+        <h2>Skills I Want to Improve</h2>
+        <p>Serving accuracy, vertical jump, and reaction time.</p>
+    </div>
+
+    <!-- Div block 2 -->
+    <div class="section-box">
+        <h2>Favorite Position</h2>
+        <p>Outside hitter because it combines offense and defense.</p>
+    </div>
+
+    <!-- Div block 3 -->
+    <div class="section-box">
+        <h2>Fun Fact</h2>
+        <p>Volleyball was originally called "mintonette."</p>
+    </div>
+
+    <!-- Anchor Link (REQUIRED) -->
+    <div class="section-box text-center anchor-link">
+        <a href="#top">Back to Top ↑</a>
+    </div>
+
+    <!-- Navigation back -->
+    <div class="section-box text-center">
+        <a href="index.html">← Back to Professional Page</a>
+    </div>
+
+</div>
+
+</body>
+</html>
